@@ -5,10 +5,16 @@ Python packages should also have short, all-lowercase names. The use of undersco
 pip
 - configured by requirements.txt
 - default to global environment
+
 pipenv
 `pipenv` creates and manages it's own virtual environments in a project with/without an existing requirements.txt
 - `>requirements.txt` by `pipenv requirements`
 - `<requirements.txt`
+poetry
+
+flit
+
+pdm
 ## Publish
 https://www.freecodecamp.org/news/how-to-create-and-upload-your-first-python-package-to-pypi/
 
