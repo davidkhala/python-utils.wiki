@@ -5,3 +5,7 @@
 ## pylint
 - Auto formatter: [autopep8](https://github.com/hhatto/autopep8)
   - pip install --upgrade autopep8
+
+
+### logging
+请注意，根记录器的默认级别为 WARNING
