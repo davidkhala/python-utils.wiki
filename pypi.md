@@ -1,2 +1,4 @@
 ## Publish
-- python3 setup.py sdist
+1. python3 setup.py sdist
+1. sudo pip3 install twine
+1. [TODO] python3 -m twine upload --repository-url https://test.pypi.org/legacy/dist/* dist
