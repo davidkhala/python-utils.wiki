@@ -14,5 +14,6 @@ https://www.freecodecamp.org/news/how-to-create-and-upload-your-first-python-pac
 
 Community tools
 - [flit](https://github.com/pypa/flit)
+  - consume `pyproject.toml`
 - [poetry](https://github.com/python-poetry/poetry) [requires Py3.7]
   - consume `pyproject.toml`
