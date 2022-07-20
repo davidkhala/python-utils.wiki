@@ -5,4 +5,4 @@ https://www.freecodecamp.org/news/how-to-create-and-upload-your-first-python-pac
 
 Community tools
 - [flit](https://github.com/pypa/flit)
-- [poetry](https://github.com/python-poetry/poetry)
+- [poetry](https://github.com/python-poetry/poetry) [requires Py3.7]
