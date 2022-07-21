@@ -15,6 +15,7 @@ poetry
 flit
 
 pdm
+- cannot be recognized in Powershell
 ## Publish
 https://www.freecodecamp.org/news/how-to-create-and-upload-your-first-python-package-to-pypi/
 
