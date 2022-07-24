@@ -1,6 +1,9 @@
 # package 
 Python packages should also have short, all-lowercase names. The use of underscores is discouraged
 
+## popular modules
+- [requests](https://pypi.org/project/requests/)
+
 ### Package Management Tools
 pip
 - configured by requirements.txt
