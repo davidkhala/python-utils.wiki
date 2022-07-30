@@ -9,3 +9,6 @@
 
 ### logging
 请注意，根记录器的默认级别为 WARNING
+
+### type
+Python 复数 4+3j 的类型为 ‘<class 'complex'>’
