@@ -12,3 +12,5 @@
 
 ### type
 Python 复数 4+3j 的类型为 ‘<class 'complex'>’
+
+Python3 中，bool 是 int 的子类，True 和 False 可以和数字相加， True==1、False==0 会返回 True
