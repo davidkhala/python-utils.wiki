@@ -12,7 +12,7 @@
 ## [poetry](https://github.com/python-poetry/poetry)
 - requires Py3.7
 - consume `pyproject.toml`
-- [install](https://python-poetry.org/docs/master/#installing-with-the-official-installer): `curl -sSL https://install.python-poetry.org | python3 -`
+- [install](https://python-poetry.org/docs/master/#installing-with-the-official-installer)
 
 
 ## [flit](https://github.com/pypa/flit)
