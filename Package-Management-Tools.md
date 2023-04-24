@@ -21,8 +21,9 @@
 ## pdm
 - cannot be recognized in Powershell
 ## Publish
-https://www.freecodecamp.org/news/how-to-create-and-upload-your-first-python-package-to-pypi/
-
+- https://www.freecodecamp.org/news/how-to-create-and-upload-your-first-python-package-to-pypi/
+- [Twine](https://twine.readthedocs.io/en/stable/)
+  - utility for publishing Python packages to [PyPI](https://pypi.org/)
 
 
 
