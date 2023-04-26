@@ -2,7 +2,7 @@
 - Python packages name should also have short, all-lowercase names. The use of underscores is discouraged
   - It should match the Regex `^([A-Z0-9]|[A-Z0-9][A-Z0-9._-]*[A-Z0-9])$`
 - Python packages can only be published as a bundle, the Project level. Project always include multiple packages.
-- Python project
+- Python project doesn't have strict naming convention
 - Python package downstream user can import Package, but not Project
 
 
