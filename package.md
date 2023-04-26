@@ -6,3 +6,4 @@
 - [requests](https://pypi.org/project/requests/)
 
 # pypi
+- **No unpublish**: PyPI does not allow for a filename to be reused, even once a project has been deleted and recreated.
