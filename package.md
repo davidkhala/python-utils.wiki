@@ -12,3 +12,5 @@
 # pypi
 - [No unpublish](https://pypi.org/help/#file-name-reuse): PyPI does not allow for a filename to be reused, even once a project has been deleted and recreated.
 - pip package installation is case-insensitive and treats underscores and hyphens equivalently.
+- [No download statistics](https://packaging.python.org/en/latest/guides/analyzing-pypi-package-downloads/)
+  - Alternatively: project [linehaul](https://github.com/pypi/linehaul-cloud-function) feed the PyPI public BigQuery dataset via Google Cloud Functions.
