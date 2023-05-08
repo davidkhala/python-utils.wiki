@@ -7,7 +7,7 @@
 
 ## pylint
 - Auto formatter: [autopep8](https://github.com/hhatto/autopep8)
-  - pip install --upgrade autopep8
+- basic syntax check: `python -m compileall -q .`
 
 
 ### logging
