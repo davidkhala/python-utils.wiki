@@ -9,6 +9,8 @@
 # Popular modules
 - [requests](https://pypi.org/project/requests/)
 
+For visualization
+- matplotlib, plotly, and seaborn
 # pypi
 - [No unpublish](https://pypi.org/help/#file-name-reuse): PyPI does not allow for a filename to be reused, even once a project has been deleted and recreated.
 - pip package installation is case-insensitive and treats underscores and hyphens equivalently.
