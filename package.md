@@ -9,6 +9,7 @@
 # Popular modules
 - [requests](https://pypi.org/project/requests/)
 - [pendulum: Python datetimes made easy](https://pendulum.eustace.io/)
+- [pipe](https://towardsdatascience.com/write-clean-python-code-using-pipes-1239a0f3abf5)
 
 For visualization
 - matplotlib, plotly, and seaborn
