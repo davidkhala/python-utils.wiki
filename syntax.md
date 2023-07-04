@@ -5,9 +5,9 @@
   - `os.getenv('key')` does not raise an exception, but returns `None`
   - `os.getenv` is a wrapper to `os.environ.get`
 - `with` 语句用于异常处理，封装了 `try…except…finally` 编码范式，提高了易用性。
- - `with` 语句实现原理建立在上下文管理器之上。
- - 上下文管理器是一个实现 `__enter__` 和 `__exit__` 方法的类。
- - `with` 语句的对象类必须是一个上下文管理器的实现
+  - `with` 语句实现原理建立在上下文管理器之上。
+  - 上下文管理器是一个实现 `__enter__` 和 `__exit__` 方法的类。
+  - `with` 语句的对象类必须是一个上下文管理器的实现
 # Best practise
 - Don't use enum, use string
 - [Use `dict` than switch/case](https://cloud.tencent.com/developer/article/1540890)
