@@ -8,6 +8,7 @@
   - `with` 语句实现原理建立在上下文管理器之上。
   - 上下文管理器是一个实现 `__enter__` 和 `__exit__` 方法的类。
   - `with` 语句的对象类必须是一个上下文管理器的实现
+- [getter and setter](https://realpython.com/python-getter-setter/)
 # Best practise
 - Don't use enum, use string
 - [Use `dict` than switch/case](https://cloud.tencent.com/developer/article/1540890)
