@@ -10,6 +10,8 @@
   - `with` 语句的对象类必须是一个上下文管理器的实现
 - [getter and setter](https://realpython.com/python-getter-setter/)
 - `is` vs `==`
+  - `is`: 指针相同
+  - `==`：值相同，常用于值和常量比较
 # Best practise
 - Don't use enum, use string
 - [Use `dict` than switch/case](https://cloud.tencent.com/developer/article/1540890)
