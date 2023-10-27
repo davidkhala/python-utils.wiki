@@ -12,6 +12,9 @@
 - `is` vs `==`
   - `is`: 指针相同
   - `==`：值相同，常用于值和常量比较
+- spread operator in python:
+  - for dict: `**`
+  - for tuple: `*`
 # Best practise
 - Don't use enum, use string
 - [Use `dict` than switch/case](https://cloud.tencent.com/developer/article/1540890)
