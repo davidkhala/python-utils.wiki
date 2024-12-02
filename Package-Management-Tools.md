@@ -22,6 +22,18 @@
 
 ## pdm
 - cannot be recognized in Powershell
+
+```
+# install
+curl -sSL https://raw.githubusercontent.com/pdm-project/pdm/main/install-pdm.py | python3 -
+
+# uninstall
+curl -sSL https://raw.githubusercontent.com/pdm-project/pdm/main/install-pdm.py | python3 - --remove
+```
+
+
+
+
 ## Publish
 - https://www.freecodecamp.org/news/how-to-create-and-upload-your-first-python-package-to-pypi/
 - [Twine](https://twine.readthedocs.io/en/stable/)
