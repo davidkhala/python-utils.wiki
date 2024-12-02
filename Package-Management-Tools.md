@@ -9,10 +9,12 @@
 - `>requirements.txt` by `pipenv requirements`
 - `<requirements.txt`
 
-## [poetry](https://github.com/python-poetry/poetry)
+## [poetry](https://python-poetry.org/)
+- [github](https://github.com/python-poetry/poetry)
 - requires Py3.7
 - consume `pyproject.toml`
-- [install](https://python-poetry.org/docs/master/#installing-with-the-official-installer)
+- Recommended by [numpy](https://numpy.org/install/#alternative-if-you-prefer-pippypi)
+  > Use Poetry as the most well-maintained tool that provides a dependency resolver and environment management capabilities in a similar fashion as conda does.
 
 
 ## [flit](https://github.com/pypa/flit)
