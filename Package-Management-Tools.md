@@ -1,15 +1,10 @@
-# Package Management Tools
 
-## pip
+
+# pip
 - consume `requirements.txt`
 - default to global environment
 
-## pipenv
-`pipenv` creates and manages it's own virtual environments in a project with/without an existing requirements.txt
-- `>requirements.txt` by `pipenv requirements`
-- `<requirements.txt`
-
-## [poetry](https://python-poetry.org/)
+# [poetry](https://python-poetry.org/)
 - [github](https://github.com/python-poetry/poetry)
 - requires Py3.7
 - consume `pyproject.toml`
@@ -17,11 +12,18 @@
   > Use Poetry as the most well-maintained tool that provides a dependency resolver and environment management capabilities in a similar fashion as conda does.
 
 
-## [flit](https://github.com/pypa/flit)
+# pipenv
+`pipenv` creates and manages it's own virtual environments in a project with/without an existing requirements.txt
+- `>requirements.txt` by `pipenv requirements`
+- `<requirements.txt`
+
+
+
+# [flit](https://github.com/pypa/flit)
 - consume `pyproject.toml`
 
-## pdm
-- cannot be recognized in Powershell
+# pdm
+- [cannot be recognized in Powershell](https://github.com/davidkhala/python-utils/issues/1)
 
 ```
 # install
