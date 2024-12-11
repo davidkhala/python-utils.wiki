@@ -12,6 +12,8 @@
 Interactive web-based computational notebook
 - more than 2.5 million public Jupyter notebooks were shared in September 2018
 - File format `.ipynb`: acronym for **Interactive Python Notebook**
+- The de facto choice for data scientists for practising and sharing various codes, quick prototyping, and Exploratory Data Analysis (EDA).
+
 It is combined of three components — the notebook application, kernels, and notebook documents.
 ## web app: The notebook application
 The notebook web application is used for writing and running codes in an interactive way
