@@ -15,6 +15,7 @@
 - spread operator in python:
   - for dict: `**`
   - for tuple: `*`
+- 泛型的类型参数是可选的, 不强制在构建对象时指定泛型的类型
 # Best practise
 - Don't use enum, use string
 - [Use `dict` than switch/case](https://cloud.tencent.com/developer/article/1540890)
