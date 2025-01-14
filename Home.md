@@ -6,4 +6,7 @@ Welcome to the python-utils wiki!
 ## Powershell
 - `python2` -> `py -2`
 - `python3` -> `py -3`
-## pyenv: Manage Python versions
+
+## Index
+- [pyenv](https://github.com/davidkhala/python-utils/tree/main/env#pyenv): the `nvm` for Python
+- [venv](https://github.com/davidkhala/python-utils/tree/main/env#venv)
