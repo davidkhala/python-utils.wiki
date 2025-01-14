@@ -4,7 +4,8 @@
 - Python packages can only be published as a bundle, the Project level. Project always include multiple packages.
 - Python project doesn't have strict naming convention
 - Python package downstream user can import Package, but not Project
-
+- Python package extra only enclose dependencies, not source code.
+  - To wrap source code together with dependencies, you need to make it in an isolated pyproject.
 
 # Popular modules
 - [requests](https://pypi.org/project/requests/)
