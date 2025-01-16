@@ -15,8 +15,14 @@
 - spread operator in python:
   - for dict: `**`
   - for tuple: `*`
-- 泛型的类型参数是可选的, 不强制在构建对象时指定泛型的类型
-# Best practise
+## 类型Type
+- 不强制在构建对象时指定泛型的类型
+- 函数的参数类型和返回类型只是一种文档注解（类型注解）。
+  - 用来增强代码可读性。
+  - 类型注解并不会强制执行类型限制，因此对函数的性能没有影响
+
+
+# Best practice
 - Don't use enum, use string
 - [Use `dict` than switch/case](https://cloud.tencent.com/developer/article/1540890)
 
