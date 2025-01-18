@@ -20,6 +20,7 @@
 - 函数的参数类型和返回类型只是一种文档注解（类型注解）。
   - 用来增强代码可读性。
   - 类型注解并不会强制执行类型限制，因此对函数的性能没有影响
+  - To check runtime type, use library `typeguard`
 
 
 # Best practice
