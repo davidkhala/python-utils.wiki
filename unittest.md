@@ -1,1 +1,3 @@
 - `unittest` only take function with prefix `test_` as test case
+- Execution order does not respect function definition order, but **function name ascending order**
+  - > Note that the order in which the various test cases will be run is determined by sorting the test function names with respect to the built-in ordering for strings
