@@ -1,5 +1,8 @@
 [naming-conventions](https://peps.python.org/pep-0008/#naming-conventions)
-- Python import 并非只是把一个文本插入另一个文本而已。程序在第一次导入指定文件时，会执行如下steps: 1. 找到模块文件 2. compile into bytecode 3. 执行模块的代码。在这之后，导入相同模块时，会跳过这些steps，而只提取内存中已加载的模块对象。已加载的模块存储在`sys.modules`表对象中。
+- Python import 并非只是把一个文本插入另一个文本而已。程序在第一次导入指定文件时，会执行如下steps: 
+  1. 找到模块文件 
+  2. compile into bytecode 
+  3. 执行模块的代码。在这之后，导入相同模块时，会跳过这些steps，而只提取内存中已加载的模块对象。已加载的模块存储在`sys.modules`表对象中。
 - `os.environ` vs `os.getenv`
   - `os.environ['key']` raises an exception if the environmental variable `key` does not exist
   - `os.getenv('key')` does not raise an exception, but returns `None`
@@ -15,6 +18,8 @@
 - spread operator in python:
   - for dict: `**`
   - for tuple: `*`
+- 列表推导式 List Comprehensions
+  - 型如`numbers = [x for x in range(10)]`
 ## 类型Type
 - 不强制在构建对象时指定泛型的类型
 - 函数的参数类型和返回类型只是一种文档注解（类型注解）。
