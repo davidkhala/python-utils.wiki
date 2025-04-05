@@ -27,7 +27,7 @@
   - 类型注解并不会强制执行类型限制，因此对函数的性能没有影响
   - To check runtime type, use library `typeguard`
 - Python 复数 4+3j 的类型为 ‘<class 'complex'>’
-- Python3 中，bool 是 int 的子类？，True 和 False 可以和数字相加， True==1、False==0 会返回 True
+- [Python3 中，bool 是 int 的子类，True 和 False 可以和数字相加， True==1、False==0 会返回 True](https://github.com/davidkhala/python-utils/blob/ae7aa039383230ff10e5cfa45ce807de564e4412/tests/syntax_test.py#L114)
 
 ## 函数
 > 大致而言，lambda就是没有预定义的函数
