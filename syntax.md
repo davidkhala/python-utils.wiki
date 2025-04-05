@@ -26,8 +26,11 @@
   - 用来增强代码可读性。
   - 类型注解并不会强制执行类型限制，因此对函数的性能没有影响
   - To check runtime type, use library `typeguard`
+- Python 复数 4+3j 的类型为 ‘<class 'complex'>’
+- Python3 中，bool 是 int 的子类？，True 和 False 可以和数字相加， True==1、False==0 会返回 True
 
-
+## 函数
+> 大致而言，lambda就是没有预定义的函数
 # Best practice
 - Don't use enum, use string
 - [Use `dict` than switch/case](https://cloud.tencent.com/developer/article/1540890)
@@ -40,7 +43,4 @@
 ### logging
 请注意，根记录器的默认级别为 WARNING
 
-### type
-Python 复数 4+3j 的类型为 ‘<class 'complex'>’
 
-Python3 中，bool 是 int 的子类，True 和 False 可以和数字相加， True==1、False==0 会返回 True
