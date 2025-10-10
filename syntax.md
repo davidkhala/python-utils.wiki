@@ -1,4 +1,8 @@
-[naming-conventions](https://peps.python.org/pep-0008/#naming-conventions)
+- 末尾加逗号会把表达式变成元组
+  - ```
+    x = [1, 2, 3],  # x 是一个 tuple，里面有一个 list
+    ```
+- [naming-conventions](https://peps.python.org/pep-0008/#naming-conventions)
 - Python import 并非只是把一个文本插入另一个文本而已。程序在第一次导入指定文件时，会执行如下steps: 
   1. 找到模块文件 
   2. compile into bytecode 
