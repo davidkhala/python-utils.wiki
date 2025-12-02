@@ -11,10 +11,7 @@
   - `os.environ['key']` raises an exception if the environmental variable `key` does not exist
   - `os.getenv('key')` does not raise an exception, but returns `None`
   - `os.getenv` is a wrapper to `os.environ.get`
-- `with` 语句用于异常处理，封装了 `try…except…finally` 编码范式，提高了易用性。
-  - `with` 语句实现原理建立在上下文管理器之上。
-  - 上下文管理器是一个实现 `__enter__` 和 `__exit__` 方法的类。
-  - `with` 语句的对象类必须是一个上下文管理器的实现
+
 - [getter and setter](https://realpython.com/python-getter-setter/)
 - `is` vs `==`
   - `is`: 指针相同
@@ -38,7 +35,12 @@
 # Best practice
 - Don't use enum, use string
 - [Use `dict` than switch/case](https://cloud.tencent.com/developer/article/1540890)
-
+## context manager
+- `with` 语句用于异常处理，封装了 `try…except…finally` 编码范式，提高了易用性。
+  - `with` 语句实现原理建立在上下文管理器之上。
+  - 上下文管理器是一个实现 `__enter__` 和 `__exit__` 方法的类。
+  - `with` 语句的对象类必须是一个上下文管理器的实现
+- `contextlib`里面提供了各种封装器，能将对象转化为context manager
 ## pylint
 - Auto formatter: [autopep8](https://github.com/hhatto/autopep8)
 - basic syntax check: `python -m compileall -q .`
