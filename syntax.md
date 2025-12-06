@@ -35,6 +35,10 @@
 # Best practice
 - Don't use enum, use string
 - [Use `dict` than switch/case](https://cloud.tencent.com/developer/article/1540890)
+- quote `'` or double-quote `"`
+  - PEP 8 的建议非常简单：选一种风格，坚持用到底。
+
+选一种风格，坚持用到底。
 ## context manager
 - `with` 语句用于异常处理，封装了 `try…except…finally` 编码范式，提高了易用性。
   - `with` 语句实现原理建立在上下文管理器之上。
