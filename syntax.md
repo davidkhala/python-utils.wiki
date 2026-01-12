@@ -3,17 +3,10 @@
     x = [1, 2, 3],  # x 是一个 tuple，里面有一个 list
     ```
 - [naming-conventions](https://peps.python.org/pep-0008/#naming-conventions)
-- Python import 并非只是把一个文本插入另一个文本而已。程序在第一次导入指定文件时，会执行如下steps: 
-  1. 找到模块文件
-    1. 如果模块module位于包package中，执行包初始化，即运行__init__.py。这使得__init__.py更适合作为common.py
-  1. compile into bytecode 
-  1. 执行模块的代码。在这之后，导入相同模块时，会跳过这些steps，而只提取内存中已加载的模块对象。已加载的模块存储在`sys.modules`表对象中。
 - `os.environ` vs `os.getenv`
   - `os.environ['key']` raises an exception if the environmental variable `key` does not exist
   - `os.getenv('key')` does not raise an exception, but returns `None`
   - `os.getenv` is a wrapper to `os.environ.get`
-
-- [getter and setter](https://realpython.com/python-getter-setter/)
 - `is` vs `==`
   - `is`: 指针相同
   - `==`：值相同，常用于值和常量比较
@@ -22,6 +15,13 @@
   - for tuple: `*`
 - 列表推导式 List Comprehensions
   - 型如`numbers = [x for x in range(10)]`
+## 类class
+- Python import 并非只是把一个文本插入另一个文本而已。程序在第一次导入指定文件时，会执行如下steps: 
+  1. 找到模块文件
+    1. 如果模块module位于包package中，执行包初始化，即运行__init__.py。这使得__init__.py更适合作为common.py
+  1. compile into bytecode 
+  1. 执行模块的代码。在这之后，导入相同模块时，会跳过这些steps，而只提取内存中已加载的模块对象。已加载的模块存储在`sys.modules`表对象中。
+- [getter and setter](https://realpython.com/python-getter-setter/)
 ## 类型Type
 - 不强制在构建对象时指定泛型的类型
 - 函数的参数类型和返回类型只是一种文档注解（类型注解）。
