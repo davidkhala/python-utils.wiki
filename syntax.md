@@ -4,9 +4,10 @@
     ```
 - [naming-conventions](https://peps.python.org/pep-0008/#naming-conventions)
 - Python import 并非只是把一个文本插入另一个文本而已。程序在第一次导入指定文件时，会执行如下steps: 
-  1. 找到模块文件 
-  2. compile into bytecode 
-  3. 执行模块的代码。在这之后，导入相同模块时，会跳过这些steps，而只提取内存中已加载的模块对象。已加载的模块存储在`sys.modules`表对象中。
+  1. 找到模块文件
+    1. 如果模块module位于包package中，执行包初始化，即运行__init__.py
+  1. compile into bytecode 
+  1. 执行模块的代码。在这之后，导入相同模块时，会跳过这些steps，而只提取内存中已加载的模块对象。已加载的模块存储在`sys.modules`表对象中。
 - `os.environ` vs `os.getenv`
   - `os.environ['key']` raises an exception if the environmental variable `key` does not exist
   - `os.getenv('key')` does not raise an exception, but returns `None`
