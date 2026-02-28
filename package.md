@@ -23,7 +23,7 @@ For data science
 > create a hierarchical configuration by composition and override it through config files and the command line.
 - [source](https://github.com/facebookresearch/hydra)
 - [doc](https://hydra.cc/docs/intro/)
-
+- [no news since 2023-02-22](https://github.com/facebookresearch/hydra/blob/main/NEWS.md)
 # pypi
 - [No unpublish](https://pypi.org/help/#file-name-reuse): PyPI does not allow for a filename to be reused, even once a project has been deleted and recreated.
 - pip package installation is case-insensitive and treats underscores and hyphens equivalently.
