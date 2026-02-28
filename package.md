@@ -10,15 +10,17 @@
 
 
 # Popular modules
-- [requests](https://pypi.org/project/requests/)
 - [pendulum: Python datetimes made easy](https://pendulum.eustace.io/)
 - [pipe](https://towardsdatascience.com/write-clean-python-code-using-pipes-1239a0f3abf5)
+
 
 For visualization
 - matplotlib, plotly, and seaborn
 
 For data science
-- Pandas, SciPy and scikit-learn
+- SciPy and scikit-learn
+## hydra
+- [source](https://github.com/facebookresearch/hydra)
 # pypi
 - [No unpublish](https://pypi.org/help/#file-name-reuse): PyPI does not allow for a filename to be reused, even once a project has been deleted and recreated.
 - pip package installation is case-insensitive and treats underscores and hyphens equivalently.
