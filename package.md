@@ -20,7 +20,10 @@ For visualization
 For data science
 - SciPy and scikit-learn
 ## `hydra-core`
+> create a hierarchical configuration by composition and override it through config files and the command line.
 - [source](https://github.com/facebookresearch/hydra)
+- [doc](https://hydra.cc/docs/intro/)
+
 # pypi
 - [No unpublish](https://pypi.org/help/#file-name-reuse): PyPI does not allow for a filename to be reused, even once a project has been deleted and recreated.
 - pip package installation is case-insensitive and treats underscores and hyphens equivalently.
