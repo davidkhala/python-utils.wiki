@@ -19,7 +19,7 @@ For visualization
 
 For data science
 - SciPy and scikit-learn
-## hydra
+## `hydra-core`
 - [source](https://github.com/facebookresearch/hydra)
 # pypi
 - [No unpublish](https://pypi.org/help/#file-name-reuse): PyPI does not allow for a filename to be reused, even once a project has been deleted and recreated.
