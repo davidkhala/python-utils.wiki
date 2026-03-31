@@ -14,6 +14,7 @@
 - [pipe](https://towardsdatascience.com/write-clean-python-code-using-pipes-1239a0f3abf5)
 - [box](https://pypi.org/project/python-box/) : let python dictionaries with advanced dot notation access
   - [source](https://github.com/cdgriffith/Box)
+  - light weighted pydantic
 
 
 For visualization
